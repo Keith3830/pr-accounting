@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="P R Accounting, LLC offers affordable tax return preparation and business accounting services in Florence, KY. Specializing in Xero, QuickBooks, and more.">
+    <meta name="keywords" content="tax preparation, business accounting, Xero, QuickBooks, Florence KY, affordable accounting">
+    <meta name="author" content="P R Accounting, LLC">
+    <title>P R Accounting, LLC - Tax & Accounting Services in Florence, KY</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>P R Accounting, LLC</h1>
+        <p>Affordable Tax & Accounting Services in Florence, KY</p>
+    </header>
+
+    <section id="hero">
+        <h2>Your Trusted Partner for Taxes and Accounting</h2>
+        <p>Get expert tax return preparation and business accounting with Xero, QuickBooks, and more. On-site or off-site, we make it easy and affordable!</p>
+        <a href="#contact" class="btn">Get a Free Consultation</a>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>Current & Prior Year Tax Returns for Individuals and Businesses</li>
+            <li>Multi-Platform Business Accounting (Xero, QuickBooks, and More)</li>
+            <li>On-Site or Off-Site Accounting Services</li>
+            <li>Reasonable Rates Tailored to Your Needs</li>
+        </ul>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>P R Accounting, LLC is based in Florence, Kentucky, and specializes in delivering personalized tax and accounting solutions. Whether you're a small business owner or an individual, we provide affordable, reliable services to keep your finances on track.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email us at <a href="mailto:keith3830@gmail.com">keith3830@gmail.com</a> or fill out the form below for a free consultation!</p>
+        <form action="https://formsubmit.co/keith3830@gmail.com" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 P R Accounting, LLC | Florence, KY | <a href="mailto:keith3830@gmail.com">keith3830@gmail.com</a></p>
+    </footer>
+</body>
+</html>
